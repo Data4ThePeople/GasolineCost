@@ -1,0 +1,11 @@
+{
+  "title": "Same gas, two denominators",
+  "caption": "Gasoline spending in 2023 by fifth of household income. The CPI measures against total spending. The two measures agree in the middle of the income range and part company at the ends.",
+  "source": "BLS Consumer Expenditure Survey 2023; BLS CPI relative importance",
+  "source_ids": [],
+  "alt": "Paired bar chart of gasoline in 2023 by fifth of income, as a share of take-home pay (blue) and of total spending (orange). Lowest fifth: 8.2% and 3.9%. Second fifth: 5.3% and 4.4%. Middle fifth: 4.1% and 4.1%. Fourth fifth: 3.2% and 3.8%. Highest fifth: 1.9% and 2.6%. A gray line marks the CPI gasoline weight, 3.4%.",
+  "width": "column",
+  "data_through": "2023-12-31",
+  "cadence": "yearly",
+  "method_link": "https://github.com/Data4ThePeople/GasolineCost/blob/main/DATASETS.md"
+}

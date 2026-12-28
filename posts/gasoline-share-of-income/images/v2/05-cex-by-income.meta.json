@@ -1,0 +1,11 @@
+{
+  "title": "What households actually spent on gas in 2023",
+  "caption": "Gasoline and other fuels as a share of take-home pay, by fifth of pretax income. From the Consumer Expenditure Survey, the last year the BLS published income after taxes. Means per consumer unit.",
+  "source": "BLS Consumer Expenditure Survey 2023; BLS CPI relative importance",
+  "source_ids": [],
+  "alt": "Bar chart of gasoline as a share of take-home pay in 2023, by fifth of household income. Lowest fifth: 8.2%. Second fifth: 5.3%. Middle fifth: 4.1%. Fourth fifth: 3.2%. Highest fifth: 1.9%. A gray line marks the CPI gasoline weight, which averaged 3.4% that year.",
+  "width": "column",
+  "data_through": "2023-12-31",
+  "cadence": "yearly",
+  "method_link": "https://github.com/Data4ThePeople/GasolineCost/blob/main/DATASETS.md"
+}

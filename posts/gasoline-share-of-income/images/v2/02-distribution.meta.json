@@ -1,0 +1,11 @@
+{
+  "title": "One number, eight very different experiences",
+  "caption": "Gasoline as a share of take-home pay at $4.48 a gallon. The top and bottom tenths are left out. Their reported income is the least reliable part of the survey, and the pattern is clear without them.",
+  "source": "BLS Consumer Expenditure Survey 2023; EIA; BLS CPI",
+  "source_ids": [],
+  "alt": "Line chart of gasoline as a share of take-home pay at $4.48 a gallon, for households ranked by income in tenths. The blue line falls from 8.1% for the second tenth to 3.2% for the ninth. It crosses the gray line for what the CPI reports, 4.3%, between the seventh and eighth tenths.",
+  "width": "column",
+  "data_through": "2026-09-21",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/GasolineCost/blob/main/DATASETS.md"
+}

@@ -43,7 +43,9 @@ Now, let's compare this to the enhancements to CPI over the same years. The BLS 
 
 Here are both tracks since 1978, the year the CPI's current design was put in place.
 
-![Two timelines since 1978: recorded music formats, and changes to the CPI](images/01-timeline.png)
+#### Same starting line, 1978
+
+![Two timelines since 1978. Recorded music, in orange: Sony Walkman 1979, CDs reach the U.S. 1983, Napster and MP3s 1999, iPod 2001, iPhone 2007, Spotify in the U.S. 2011. The CPI, in blue: item and outlet sample design 1978, rental equivalence for homeowners 1983, geometric mean formula 1999, chained CPI published 2002, gas prices from outside data 2021, annual weight updates 2023.](images/v2/01-timeline.png)
 *Music dates are the year each format arrived for American listeners. CPI dates are when each change took effect.*
 
 And that's the problem. One highly competitive industry was dismantled and rebuilt from the ground up by technology. The other (our government's inflation measure) is a monopoly, with no competitive forces present to force innovation. And so, it improved a bit here and there. But it remains largely stuck in the 1970s. But look at the bright side, at least CPI is better off than our poverty measure, which was developed and stuck in the 1960s ([we wrote about that one here](https://www.data4thepeople.com/p/frozen-in-1963)).
@@ -60,8 +62,10 @@ A lot has changed since then regarding technology. For example, the tool I have 
 
 That distribution already exists in the data. Here is what one month of gasoline looks like when you stop averaging it into a single household.
 
-![Gasoline as a share of take-home pay across eight income groups, against the CPI's 4.3%](images/02-distribution.png)
-*The top and bottom tenths are left out. Their reported income is the least reliable part of the survey, and the pattern is clear without them.*
+#### One number, eight very different experiences
+
+![Line chart of gasoline as a share of take-home pay at $4.48 a gallon, for households ranked by income in tenths. The blue line falls from 8.1% for the second tenth to 3.2% for the ninth. It crosses the gray line for what the CPI reports, 4.3%, between the seventh and eighth tenths.](images/v2/02-distribution.png)
+*Gasoline as a share of take-home pay at $4.48 a gallon. The top and bottom tenths are left out. Their reported income is the least reliable part of the survey, and the pattern is clear without them.*
 
 The CPI reports 4.3%. Working up the income ladder, the share runs from 8.1% to 3.2%, crossing the CPI's number somewhere between the seventh and eighth tenths. One number is standing in for all of that.
 
@@ -93,8 +97,10 @@ We took six households that the government's own data says exist. The Census Bur
 
 The gap shows up immediately. Five of our six households spend more of their income on gas than the CPI's 4.3%, and the ones furthest above it have the least room to absorb it.
 
-![Six households, gasoline as a share of take-home pay, against the CPI's 4.3% line](images/03-share-by-household.png)
-*At $4.48 a gallon. Take-home pay counts federal income and payroll taxes only.*
+#### Gasoline as a share of take-home pay
+
+![Bar chart of gasoline as a share of take-home pay for six households at $4.48 a gallon. Median household: 5.7%. Single young adult: 5.0%. Rural family: 7.7%. Lower-income family: 8.7%. Retired couple: 2.9%. Suburban three-car family: 5.8%. A gray line marks the CPI gasoline weight, 4.3%. The retired couple is the only one below it.](images/v2/03-share-by-household.png)
+*At $4.48 a gallon. Take-home pay counts federal income and payroll taxes only. The CPI weight is the July 2026 figure, 3.8%, moved to the September 21, 2026, pump price.*
 
 The median American household, a married couple with two cars and $87,460 of income before tax, spends $4,240 a year on gasoline. That is $353 a month, and it is 5.7% of what they take home. A family at the 20th percentile of income, $35,800 before tax, spends less on gas in dollars, $3,726, but that is 8.7% of their take-home pay. A rural family with a car and a pickup is at 7.7%. A retired couple with one car is at 2.9%, below the CPI's number, which is its own kind of finding.
 
@@ -108,15 +114,19 @@ Now the part that the single number hides completely.
 
 A share is a snapshot. What matters when prices move is the slope: how fast your share climbs when the price at the pump climbs. Take two households that drive exactly the same way, 20,000 miles a year in a car that gets 25 miles to the gallon. One earns $35,800 before tax, the other $182,400. Put their shares next to the CPI's at every price from $2 to $7, and the three lines fan apart. Each dollar at the pump adds 2.4 points to the lower-income household's share, 0.9 points in the CPI, and 0.6 points to the higher-income household's.
 
-![Gasoline as a share of take-home pay at every price, at two incomes, against the CPI](images/04-lines-two-incomes.png)
-*Married couple with no children in both cases, 20,000 miles a year at 25 miles per gallon. Only income differs.*
+#### Same car, same commute, two incomes
+
+![Line chart of gasoline as a share of take-home pay at prices from $2 to $7 a gallon, for the same driving at two incomes. The blue line, a household with $35,800 of income, climbs from 4.9% to 17.1%. The orange line, $182,400 of income, goes from 1.1% to 3.8%. The gray line, what the CPI reports, runs between them from 1.9% to 6.5%.](images/v2/04-lines-two-incomes.png)
+*Gasoline as a share of take-home pay. Married couple with no children in both cases, 20,000 miles a year at 25 miles per gallon. Only income differs.*
 
 Between $3 and $6 gas, the first household goes from 7.3% of its take-home pay to 14.7%, while the second moves from 1.6% to 3.3%. Same car, same commute, same pump, and the CPI's single line runs down the middle of both.
 
 You might reasonably ask whether these households are made up. They are built from published averages, so we checked them against what people told the government they actually spent.
 
-![Gasoline as a share of take-home pay by income fifth, 2023](images/05-cex-by-income.png)
-*From the Consumer Expenditure Survey, the last year the BLS published income after taxes. Means per consumer unit.*
+#### What households actually spent on gas in 2023
+
+![Bar chart of gasoline as a share of take-home pay in 2023, by fifth of household income. Lowest fifth: 8.2%. Second fifth: 5.3%. Middle fifth: 4.1%. Fourth fifth: 3.2%. Highest fifth: 1.9%. A gray line marks the CPI gasoline weight, which averaged 3.4% that year.](images/v2/05-cex-by-income.png)
+*Gasoline and other fuels as a share of take-home pay, by fifth of pretax income. From the Consumer Expenditure Survey, the last year the BLS published income after taxes. Means per consumer unit.*
 
 In 2023, the lowest fifth of households by income spent 8.2% of their take-home pay on gasoline and the top fifth spent 1.9%. Move those to today's price and the range runs from about 10.4% down to 2.4%. Our six households sit inside that range, which is validation for the simple math that runs the tool.
 
@@ -144,8 +154,10 @@ I don't have any power here beyond this report. All I can do is share data and s
 
 Because spending can run well above income. In 2024 the lowest fifth of households reported $16,658 of income before taxes and $35,046 of spending. That gap gets filled somehow: savings drawn down, a retirement account tapped, family help, assistance the survey does not count as income, and for some households, credit. All of it lands in the denominator, which makes every item look like a smaller slice of life at exactly the income level with the least room to absorb it. Measured against what they earn, the picture changes.
 
-![Gasoline spending in 2023 measured against take-home pay and against total spending](images/06-denominator.png)
-*The two measures agree in the middle of the income range and part company at the ends.*
+#### Same gas, two denominators
+
+![Paired bar chart of gasoline in 2023 by fifth of income, as a share of take-home pay (blue) and of total spending (orange). Lowest fifth: 8.2% and 3.9%. Second fifth: 5.3% and 4.4%. Middle fifth: 4.1% and 4.1%. Fourth fifth: 3.2% and 3.8%. Highest fifth: 1.9% and 2.6%. A gray line marks the CPI gasoline weight, 3.4%.](images/v2/06-denominator.png)
+*Gasoline spending in 2023 by fifth of household income. The CPI measures against total spending. The two measures agree in the middle of the income range and part company at the ends.*
 
 Everything in this chart is 2023, the last year the BLS published income after taxes, when regular gasoline averaged $3.52 a gallon rather than today's $4.48. The CPI's gasoline weight averaged 3.4% across that year, so read these numbers against that line and not against the 4.3% used earlier in this post.
 
@@ -159,7 +171,7 @@ Weight each household equally instead and gasoline's share of spending in 2024 c
 
 ### What is Inflation 4 The People?
 
-It is the name we are giving the idea in this post: an inflation measure that reports the range of experiences across real households instead of one average. I4TP for short. This piece is the first piece of it, built on gasoline because gasoline is the easiest place to start. More is coming.
+It is the name we are giving the idea in this post: an inflation measure that reports the range of experiences across real households instead of one average. I4TP for short. This piece is the first piece of it, built on gasoline because gasoline is the easiest place to start.
 
 ### Is the CPI wrong?
 

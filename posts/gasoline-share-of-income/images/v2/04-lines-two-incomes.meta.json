@@ -1,0 +1,11 @@
+{
+  "title": "Same car, same commute, two incomes",
+  "caption": "Gasoline as a share of take-home pay. Married couple with no children in both cases, 20,000 miles a year at 25 miles per gallon. Only income differs.",
+  "source": "EIA; BLS; Census Bureau (2025 income percentiles, 20th and 80th); IRS",
+  "source_ids": [],
+  "alt": "Line chart of gasoline as a share of take-home pay at prices from $2 to $7 a gallon, for the same driving at two incomes. The blue line, a household with $35,800 of income, climbs from 4.9% to 17.1%. The orange line, $182,400 of income, goes from 1.1% to 3.8%. The gray line, what the CPI reports, runs between them from 1.9% to 6.5%.",
+  "width": "column",
+  "data_through": "2026-09-21",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/GasolineCost/blob/main/DATASETS.md"
+}

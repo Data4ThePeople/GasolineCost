@@ -1,0 +1,11 @@
+{
+  "title": "Gasoline as a share of take-home pay",
+  "caption": "At $4.48 a gallon. Take-home pay counts federal income and payroll taxes only. The CPI weight is the July 2026 figure, 3.8%, moved to the September 21, 2026 pump price.",
+  "source": "EIA; BLS; Census Bureau; FHWA; IRS",
+  "source_ids": [],
+  "alt": "Bar chart of gasoline as a share of take-home pay for six households at $4.48 a gallon. Median household: 5.7%. Single young adult: 5.0%. Rural family: 7.7%. Lower-income family: 8.7%. Retired couple: 2.9%. Suburban three-car family: 5.8%. A gray line marks the CPI gasoline weight, 4.3%. The retired couple is the only one below it.",
+  "width": "column",
+  "data_through": "2026-09-21",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/GasolineCost/blob/main/DATASETS.md"
+}

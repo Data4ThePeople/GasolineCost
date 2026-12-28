@@ -47,5 +47,47 @@
     "height": 1080,
     "url": "https://images.prismic.io/data4thepeople/ekBoqxRNmePsZX4N_gasoline-share-of-income-hero-1680x1080.png?auto=format,compress",
     "stamp": "2976532:1790271971"
+  },
+  "images/v2/01-timeline.png": {
+    "id": "gA4sfLmLHq250RDI",
+    "width": 1600,
+    "height": 1200,
+    "url": "https://images.prismic.io/data4thepeople/gA4sfLmLHq250RDI_01-timeline.png?auto=format,compress",
+    "stamp": "136014:1798484616"
+  },
+  "images/v2/02-distribution.png": {
+    "id": "aHDVbMGZInzaGQpJ",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/aHDVbMGZInzaGQpJ_02-distribution.png?auto=format,compress",
+    "stamp": "78893:1798484616"
+  },
+  "images/v2/03-share-by-household.png": {
+    "id": "VuLmE_pid5chDb0-",
+    "width": 1600,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/VuLmE_pid5chDb0-_03-share-by-household.png?auto=format,compress",
+    "stamp": "88243:1798484616"
+  },
+  "images/v2/04-lines-two-incomes.png": {
+    "id": "xQwRql069QXl1jdV",
+    "width": 1600,
+    "height": 1100,
+    "url": "https://images.prismic.io/data4thepeople/xQwRql069QXl1jdV_04-lines-two-incomes.png?auto=format,compress",
+    "stamp": "125356:1798484616"
+  },
+  "images/v2/05-cex-by-income.png": {
+    "id": "w77I-Y_X_xe38k9V",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/w77I-Y_X_xe38k9V_05-cex-by-income.png?auto=format,compress",
+    "stamp": "64129:1798484616"
+  },
+  "images/v2/06-denominator.png": {
+    "id": "XKJuIqw5Yl-SqFEQ",
+    "width": 1600,
+    "height": 1200,
+    "url": "https://images.prismic.io/data4thepeople/XKJuIqw5Yl-SqFEQ_06-denominator.png?auto=format,compress",
+    "stamp": "98576:1798484616"
   }
 }

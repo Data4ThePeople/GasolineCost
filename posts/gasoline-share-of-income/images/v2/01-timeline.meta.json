@@ -1,0 +1,11 @@
+{
+  "title": "Same starting line, 1978",
+  "caption": "Music dates are the year each format arrived for American listeners. CPI dates are when each change took effect.",
+  "source": "BLS CPI Handbook of Methods and BLS announcements; company and industry records for the music dates",
+  "source_ids": [],
+  "alt": "Two timelines since 1978. Recorded music, in orange: Sony Walkman 1979, CDs reach the U.S. 1983, Napster and MP3s 1999, iPod 2001, iPhone 2007, Spotify in the U.S. 2011. The CPI, in blue: item and outlet sample design 1978, rental equivalence for homeowners 1983, geometric mean formula 1999, chained CPI published 2002, gas prices from outside data 2021, annual weight updates 2023.",
+  "width": "wide",
+  "data_through": null,
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/GasolineCost/blob/main/DATASETS.md"
+}

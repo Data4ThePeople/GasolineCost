@@ -28,6 +28,7 @@ None.
 
 ## Log
 
+- 2026-12-28 Redesign: gasoline-share-of-income moved to the new site design (6 pictures, titles, captions and alt text). Later edits on the live page were copied into POST.md first. Pushed to Prismic as a draft in the Migration Release; Eric publishes it. New pictures are in images/v2/.
 - 2026-09-25 Final pass after 2g: email subject and preview reworked ("We each feel inflation differently"), closing line and button rewritten, and a handful of prose edits in POST.md, all republished to the Prismic draft. Post stays complete.
 
 - 2026-09-24 Step 2g confirmed done. **Post complete.** Prismic draft arVlfhEAAC4AMaF5 waits in the Migration Release, dated 2026-09-24 19:00 EDT. Tool: data4thepeople.github.io/GasolineCost. Embargoed copy of the post: .../post.html.

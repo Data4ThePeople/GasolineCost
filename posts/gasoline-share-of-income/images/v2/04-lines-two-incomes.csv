@@ -1,0 +1,304 @@
+date,value,series
+$2.00 a gallon,4.892771846990793,Lower-income household
+$2.05 a gallon,5.015091143165562,Lower-income household
+$2.10 a gallon,5.137410439340332,Lower-income household
+$2.15 a gallon,5.259729735515102,Lower-income household
+$2.20 a gallon,5.3820490316898715,Lower-income household
+$2.25 a gallon,5.504368327864642,Lower-income household
+$2.30 a gallon,5.626687624039412,Lower-income household
+$2.35 a gallon,5.749006920214181,Lower-income household
+$2.40 a gallon,5.871326216388951,Lower-income household
+$2.45 a gallon,5.993645512563721,Lower-income household
+$2.50 a gallon,6.11596480873849,Lower-income household
+$2.55 a gallon,6.2382841049132605,Lower-income household
+$2.60 a gallon,6.360603401088031,Lower-income household
+$2.65 a gallon,6.4829226972628,Lower-income household
+$2.70 a gallon,6.60524199343757,Lower-income household
+$2.75 a gallon,6.72756128961234,Lower-income household
+$2.80 a gallon,6.849880585787109,Lower-income household
+$2.85 a gallon,6.972199881961879,Lower-income household
+$2.90 a gallon,7.0945191781366495,Lower-income household
+$2.95 a gallon,7.216838474311419,Lower-income household
+$3.00 a gallon,7.339157770486189,Lower-income household
+$3.05 a gallon,7.461477066660959,Lower-income household
+$3.10 a gallon,7.583796362835728,Lower-income household
+$3.15 a gallon,7.706115659010499,Lower-income household
+$3.20 a gallon,7.828434955185268,Lower-income household
+$3.25 a gallon,7.9507542513600376,Lower-income household
+$3.30 a gallon,8.073073547534808,Lower-income household
+$3.35 a gallon,8.195392843709577,Lower-income household
+$3.40 a gallon,8.317712139884348,Lower-income household
+$3.45 a gallon,8.440031436059117,Lower-income household
+$3.50 a gallon,8.562350732233886,Lower-income household
+$3.55 a gallon,8.684670028408657,Lower-income household
+$3.60 a gallon,8.806989324583427,Lower-income household
+$3.65 a gallon,8.929308620758196,Lower-income household
+$3.70 a gallon,9.051627916932967,Lower-income household
+$3.75 a gallon,9.173947213107736,Lower-income household
+$3.80 a gallon,9.296266509282505,Lower-income household
+$3.85 a gallon,9.418585805457276,Lower-income household
+$3.90 a gallon,9.540905101632045,Lower-income household
+$3.95 a gallon,9.663224397806815,Lower-income household
+$4.00 a gallon,9.785543693981586,Lower-income household
+$4.05 a gallon,9.907862990156357,Lower-income household
+$4.10 a gallon,10.030182286331124,Lower-income household
+$4.15 a gallon,10.152501582505895,Lower-income household
+$4.20 a gallon,10.274820878680664,Lower-income household
+$4.25 a gallon,10.397140174855434,Lower-income household
+$4.30 a gallon,10.519459471030206,Lower-income household
+$4.35 a gallon,10.641778767204974,Lower-income household
+$4.40 a gallon,10.764098063379743,Lower-income household
+$4.45 a gallon,10.886417359554514,Lower-income household
+$4.50 a gallon,11.008736655729283,Lower-income household
+$4.55 a gallon,11.131055951904054,Lower-income household
+$4.60 a gallon,11.253375248078823,Lower-income household
+$4.65 a gallon,11.375694544253593,Lower-income household
+$4.70 a gallon,11.498013840428362,Lower-income household
+$4.75 a gallon,11.620333136603133,Lower-income household
+$4.80 a gallon,11.742652432777904,Lower-income household
+$4.85 a gallon,11.864971728952671,Lower-income household
+$4.90 a gallon,11.987291025127442,Lower-income household
+$4.95 a gallon,12.109610321302211,Lower-income household
+$5.00 a gallon,12.23192961747698,Lower-income household
+$5.05 a gallon,12.354248913651753,Lower-income household
+$5.10 a gallon,12.476568209826521,Lower-income household
+$5.15 a gallon,12.59888750600129,Lower-income household
+$5.20 a gallon,12.721206802176061,Lower-income household
+$5.25 a gallon,12.84352609835083,Lower-income household
+$5.30 a gallon,12.965845394525601,Lower-income household
+$5.35 a gallon,13.08816469070037,Lower-income household
+$5.40 a gallon,13.21048398687514,Lower-income household
+$5.45 a gallon,13.332803283049909,Lower-income household
+$5.50 a gallon,13.45512257922468,Lower-income household
+$5.55 a gallon,13.577441875399451,Lower-income household
+$5.60 a gallon,13.699761171574218,Lower-income household
+$5.65 a gallon,13.82208046774899,Lower-income household
+$5.70 a gallon,13.944399763923759,Lower-income household
+$5.75 a gallon,14.066719060098528,Lower-income household
+$5.80 a gallon,14.1890383562733,Lower-income household
+$5.85 a gallon,14.311357652448068,Lower-income household
+$5.90 a gallon,14.433676948622837,Lower-income household
+$5.95 a gallon,14.555996244797608,Lower-income household
+$6.00 a gallon,14.678315540972378,Lower-income household
+$6.05 a gallon,14.800634837147147,Lower-income household
+$6.10 a gallon,14.92295413332192,Lower-income household
+$6.15 a gallon,15.045273429496687,Lower-income household
+$6.20 a gallon,15.167592725671456,Lower-income household
+$6.25 a gallon,15.289912021846227,Lower-income household
+$6.30 a gallon,15.412231318020996,Lower-income household
+$6.35 a gallon,15.534550614195767,Lower-income household
+$6.40 a gallon,15.656869910370537,Lower-income household
+$6.45 a gallon,15.779189206545306,Lower-income household
+$6.50 a gallon,15.901508502720075,Lower-income household
+$6.55 a gallon,16.023827798894846,Lower-income household
+$6.60 a gallon,16.146147095069615,Lower-income household
+$6.65 a gallon,16.268466391244385,Lower-income household
+$6.70 a gallon,16.390785687419154,Lower-income household
+$6.75 a gallon,16.513104983593927,Lower-income household
+$6.80 a gallon,16.635424279768696,Lower-income household
+$6.85 a gallon,16.757743575943465,Lower-income household
+$6.90 a gallon,16.880062872118234,Lower-income household
+$6.95 a gallon,17.002382168293003,Lower-income household
+$7.00 a gallon,17.124701464467773,Lower-income household
+$2.00 a gallon,1.096052566681098,Higher-income household
+$2.05 a gallon,1.1234538808481256,Higher-income household
+$2.10 a gallon,1.1508551950151529,Higher-income household
+$2.15 a gallon,1.1782565091821804,Higher-income household
+$2.20 a gallon,1.205657823349208,Higher-income household
+$2.25 a gallon,1.2330591375162354,Higher-income household
+$2.30 a gallon,1.2604604516832627,Higher-income household
+$2.35 a gallon,1.2878617658502902,Higher-income household
+$2.40 a gallon,1.3152630800173177,Higher-income household
+$2.45 a gallon,1.3426643941843452,Higher-income household
+$2.50 a gallon,1.3700657083513725,Higher-income household
+$2.55 a gallon,1.3974670225184,Higher-income household
+$2.60 a gallon,1.4248683366854276,Higher-income household
+$2.65 a gallon,1.4522696508524549,Higher-income household
+$2.70 a gallon,1.4796709650194824,Higher-income household
+$2.75 a gallon,1.5070722791865099,Higher-income household
+$2.80 a gallon,1.5344735933535374,Higher-income household
+$2.85 a gallon,1.5618749075205647,Higher-income household
+$2.90 a gallon,1.5892762216875922,Higher-income household
+$2.95 a gallon,1.6166775358546197,Higher-income household
+$3.00 a gallon,1.644078850021647,Higher-income household
+$3.05 a gallon,1.6714801641886745,Higher-income household
+$3.10 a gallon,1.698881478355702,Higher-income household
+$3.15 a gallon,1.7262827925227298,Higher-income household
+$3.20 a gallon,1.7536841066897568,Higher-income household
+$3.25 a gallon,1.7810854208567843,Higher-income household
+$3.30 a gallon,1.8084867350238119,Higher-income household
+$3.35 a gallon,1.8358880491908394,Higher-income household
+$3.40 a gallon,1.8632893633578667,Higher-income household
+$3.45 a gallon,1.8906906775248942,Higher-income household
+$3.50 a gallon,1.9180919916919217,Higher-income household
+$3.55 a gallon,1.945493305858949,Higher-income household
+$3.60 a gallon,1.9728946200259765,Higher-income household
+$3.65 a gallon,2.0002959341930038,Higher-income household
+$3.70 a gallon,2.0276972483600315,Higher-income household
+$3.75 a gallon,2.055098562527059,Higher-income household
+$3.80 a gallon,2.0824998766940865,Higher-income household
+$3.85 a gallon,2.109901190861114,Higher-income household
+$3.90 a gallon,2.137302505028141,Higher-income household
+$3.95 a gallon,2.164703819195169,Higher-income household
+$4.00 a gallon,2.192105133362196,Higher-income household
+$4.05 a gallon,2.219506447529224,Higher-income household
+$4.10 a gallon,2.246907761696251,Higher-income household
+$4.15 a gallon,2.2743090758632785,Higher-income household
+$4.20 a gallon,2.3017103900303058,Higher-income household
+$4.25 a gallon,2.3291117041973335,Higher-income household
+$4.30 a gallon,2.3565130183643612,Higher-income household
+$4.35 a gallon,2.3839143325313885,Higher-income household
+$4.40 a gallon,2.411315646698416,Higher-income household
+$4.45 a gallon,2.438716960865443,Higher-income household
+$4.50 a gallon,2.466118275032471,Higher-income household
+$4.55 a gallon,2.4935195891994986,Higher-income household
+$4.60 a gallon,2.5209209033665254,Higher-income household
+$4.65 a gallon,2.548322217533553,Higher-income household
+$4.70 a gallon,2.5757235317005804,Higher-income household
+$4.75 a gallon,2.6031248458676077,Higher-income household
+$4.80 a gallon,2.630526160034636,Higher-income household
+$4.85 a gallon,2.6579274742016628,Higher-income household
+$4.90 a gallon,2.6853287883686905,Higher-income household
+$4.95 a gallon,2.712730102535718,Higher-income household
+$5.00 a gallon,2.740131416702745,Higher-income household
+$5.05 a gallon,2.767532730869773,Higher-income household
+$5.10 a gallon,2.7949340450368,Higher-income household
+$5.15 a gallon,2.8223353592038274,Higher-income household
+$5.20 a gallon,2.849736673370855,Higher-income household
+$5.25 a gallon,2.8771379875378824,Higher-income household
+$5.30 a gallon,2.90453930170491,Higher-income household
+$5.35 a gallon,2.9319406158719374,Higher-income household
+$5.40 a gallon,2.9593419300389647,Higher-income household
+$5.45 a gallon,2.986743244205992,Higher-income household
+$5.50 a gallon,3.0141445583730198,Higher-income household
+$5.55 a gallon,3.0415458725400475,Higher-income household
+$5.60 a gallon,3.068947186707075,Higher-income household
+$5.65 a gallon,3.096348500874102,Higher-income household
+$5.70 a gallon,3.1237498150411294,Higher-income household
+$5.75 a gallon,3.151151129208157,Higher-income household
+$5.80 a gallon,3.178552443375185,Higher-income household
+$5.85 a gallon,3.2059537575422117,Higher-income household
+$5.90 a gallon,3.2333550717092394,Higher-income household
+$5.95 a gallon,3.2607563858762667,Higher-income household
+$6.00 a gallon,3.288157700043294,Higher-income household
+$6.05 a gallon,3.3155590142103217,Higher-income household
+$6.10 a gallon,3.3429603283773495,Higher-income household
+$6.15 a gallon,3.3703616425443768,Higher-income household
+$6.20 a gallon,3.397762956711404,Higher-income household
+$6.25 a gallon,3.4251642708784313,Higher-income household
+$6.30 a gallon,3.452565585045459,Higher-income household
+$6.35 a gallon,3.479966899212487,Higher-income household
+$6.40 a gallon,3.5073682133795137,Higher-income household
+$6.45 a gallon,3.5347695275465414,Higher-income household
+$6.50 a gallon,3.5621708417135687,Higher-income household
+$6.55 a gallon,3.589572155880596,Higher-income household
+$6.60 a gallon,3.6169734700476237,Higher-income household
+$6.65 a gallon,3.644374784214651,Higher-income household
+$6.70 a gallon,3.6717760983816787,Higher-income household
+$6.75 a gallon,3.699177412548706,Higher-income household
+$6.80 a gallon,3.7265787267157333,Higher-income household
+$6.85 a gallon,3.753980040882761,Higher-income household
+$6.90 a gallon,3.7813813550497883,Higher-income household
+$6.95 a gallon,3.8087826692168156,Higher-income household
+$7.00 a gallon,3.8361839833838434,Higher-income household
+$2.00 a gallon,1.9491869135278086,What the CPI reports
+$2.05 a gallon,1.9969434823402954,What the CPI reports
+$2.10 a gallon,2.0446535532298724,What the CPI reports
+$2.15 a gallon,2.0923171940721685,What the CPI reports
+$2.20 a gallon,2.13993447261077,What the CPI reports
+$2.25 a gallon,2.1875054564575374,What the CPI reports
+$2.30 a gallon,2.2350302130929296,What the CPI reports
+$2.35 a gallon,2.2825088098663193,What the CPI reports
+$2.40 a gallon,2.329941313996312,What the CPI reports
+$2.45 a gallon,2.377327792571063,What the CPI reports
+$2.50 a gallon,2.4246683125485977,What the CPI reports
+$2.55 a gallon,2.4719629407571198,What the CPI reports
+$2.60 a gallon,2.5192117438953323,What the CPI reports
+$2.65 a gallon,2.5664147885327466,What the CPI reports
+$2.70 a gallon,2.613572141109998,What the CPI reports
+$2.75 a gallon,2.6606838679391562,What the CPI reports
+$2.80 a gallon,2.7077500352040356,What the CPI reports
+$2.85 a gallon,2.754770708960506,What the CPI reports
+$2.90 a gallon,2.8017459551368025,What the CPI reports
+$2.95 a gallon,2.8486758395338327,What the CPI reports
+$3.00 a gallon,2.895560427825481,What the CPI reports
+$3.05 a gallon,2.9423997855589215,What the CPI reports
+$3.10 a gallon,2.9891939781549177,What the CPI reports
+$3.15 a gallon,3.035943070908129,What the CPI reports
+$3.20 a gallon,3.082647128987416,What the CPI reports
+$3.25 a gallon,3.1293062174361403,What the CPI reports
+$3.30 a gallon,3.17592040117247,What the CPI reports
+$3.35 a gallon,3.2224897449896774,What the CPI reports
+$3.40 a gallon,3.2690143135564402,What the CPI reports
+$3.45 a gallon,3.3154941714171415,What the CPI reports
+$3.50 a gallon,3.361929382992168,What the CPI reports
+$3.55 a gallon,3.40832001257821,What the CPI reports
+$3.60 a gallon,3.4546661243485515,What the CPI reports
+$3.65 a gallon,3.5009677823533742,What the CPI reports
+$3.70 a gallon,3.547225050520047,What the CPI reports
+$3.75 a gallon,3.593437992653421,What the CPI reports
+$3.80 a gallon,3.6396066724361273,What the CPI reports
+$3.85 a gallon,3.6857311534288626,What the CPI reports
+$3.90 a gallon,3.7318114990706865,What the CPI reports
+$3.95 a gallon,3.777847772679307,What the CPI reports
+$4.00 a gallon,3.823840037451378,What the CPI reports
+$4.05 a gallon,3.869788356462782,What the CPI reports
+$4.10 a gallon,3.9156927926689207,What the CPI reports
+$4.15 a gallon,3.9615534089050026,What the CPI reports
+$4.20 a gallon,4.00737026788633,What the CPI reports
+$4.25 a gallon,4.053143432208581,What the CPI reports
+$4.30 a gallon,4.098872964348106,What the CPI reports
+$4.35 a gallon,4.144558926662194,What the CPI reports
+$4.40 a gallon,4.190201381389376,What the CPI reports
+$4.45 a gallon,4.235800390649688,What the CPI reports
+$4.50 a gallon,4.281356016444969,What the CPI reports
+$4.55 a gallon,4.326868320659134,What the CPI reports
+$4.60 a gallon,4.372337365058451,What the CPI reports
+$4.65 a gallon,4.417763211291837,What the CPI reports
+$4.70 a gallon,4.46314592089111,What the CPI reports
+$4.75 a gallon,4.5084855552712915,What the CPI reports
+$4.80 a gallon,4.55378217573087,What the CPI reports
+$4.85 a gallon,4.59903584345208,What the CPI reports
+$4.90 a gallon,4.644246619501183,What the CPI reports
+$4.95 a gallon,4.689414564828732,What the CPI reports
+$5.00 a gallon,4.7345397402698515,What the CPI reports
+$5.05 a gallon,4.779622206544515,What the CPI reports
+$5.10 a gallon,4.824662024257805,What the CPI reports
+$5.15 a gallon,4.869659253900199,What the CPI reports
+$5.20 a gallon,4.914613955847827,What the CPI reports
+$5.25 a gallon,4.959526190362753,What the CPI reports
+$5.30 a gallon,5.004396017593238,What the CPI reports
+$5.35 a gallon,5.049223497574004,What the CPI reports
+$5.40 a gallon,5.094008690226514,What the CPI reports
+$5.45 a gallon,5.13875165535923,What the CPI reports
+$5.50 a gallon,5.183452452667882,What the CPI reports
+$5.55 a gallon,5.228111141735731,What the CPI reports
+$5.60 a gallon,5.2727277820338365,What the CPI reports
+$5.65 a gallon,5.3173024329213225,What the CPI reports
+$5.70 a gallon,5.361835153645635,What the CPI reports
+$5.75 a gallon,5.406326003342808,What the CPI reports
+$5.80 a gallon,5.450775041037726,What the CPI reports
+$5.85 a gallon,5.49518232564438,What the CPI reports
+$5.90 a gallon,5.539547915966138,What the CPI reports
+$5.95 a gallon,5.583871870695992,What the CPI reports
+$6.00 a gallon,5.628154248416826,What the CPI reports
+$6.05 a gallon,5.67239510760167,What the CPI reports
+$6.10 a gallon,5.716594506613962,What the CPI reports
+$6.15 a gallon,5.760752503707791,What the CPI reports
+$6.20 a gallon,5.804869157028177,What the CPI reports
+$6.25 a gallon,5.8489445246113,What the CPI reports
+$6.30 a gallon,5.892978664384773,What the CPI reports
+$6.35 a gallon,5.93697163416789,What the CPI reports
+$6.40 a gallon,5.9809234916718745,What the CPI reports
+$6.45 a gallon,6.024834294500139,What the CPI reports
+$6.50 a gallon,6.068704100148531,What the CPI reports
+$6.55 a gallon,6.11253296600559,What the CPI reports
+$6.60 a gallon,6.156320949352791,What the CPI reports
+$6.65 a gallon,6.200068107364799,What the CPI reports
+$6.70 a gallon,6.243774497109713,What the CPI reports
+$6.75 a gallon,6.287440175549324,What the CPI reports
+$6.80 a gallon,6.331065199539348,What the CPI reports
+$6.85 a gallon,6.3746496258296865,What the CPI reports
+$6.90 a gallon,6.41819351106466,What the CPI reports
+$6.95 a gallon,6.461696911783268,What the CPI reports
+$7.00 a gallon,6.50515988441942,What the CPI reports
