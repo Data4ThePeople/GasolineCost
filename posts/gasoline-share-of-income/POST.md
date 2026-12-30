@@ -33,6 +33,8 @@ We're not going to fix this today. That's well beyond our pay grade. But we are 
 
 ## Illustrating the problem: we're still using a tape deck when we could stream
 
+::: spacer 5px
+
 Go back to 1978. That was the year the modern CPI infrastructure was rolled out, introducing the same item and outlet sample design we use today. One year later, Sony released the Walkman, popularizing personal cassette tapes.
 
 What do these two completely unrelated events have in common?
@@ -54,6 +56,8 @@ Either way, imagine a world where cassette tapes (and music) had the same lack o
 
 ## How we can fix this
 
+::: spacer 5px
+
 The reason why inflation is broken is not because CPI is broken. Think of CPI as one "person" out of 342 million. It is based on a set of weights, shares of wallet, that this "person" pays for stuff. It just so happens that in July 2026, CPI spent 3.8% of its money on gasoline, and 2.6% of its money on auto insurance, and 1.0% of its money on airfares. Cool. That's CPI's experience, and I am willing to bet that it does not jibe with lots of people's experience out there.
 
 And here's the deal. With late 1970s technology, that was the best we could do. We could put together an inordinately complex methodology to measure the experience of this one "person" as best as we could. And then we wired that one number into everything. It tells people what inflation was. It moves Social Security checks and federal retiree pensions. It adjusts tax brackets and the standard deduction. It sets the rebates drug makers owe Medicaid and Medicare when they raise prices faster than inflation. It updates the poverty guidelines that decide who qualifies for help, and the food plan behind SNAP benefits. It sets what inflation-protected savings bonds and Treasury securities pay. Outside the government, it raises union wages, commercial rents and alimony payments. And it sits on the table when the Federal Reserve decides what to do with interest rates.
@@ -70,6 +74,8 @@ That distribution already exists in the data. Here is what one month of gasoline
 The CPI reports 4.3%. Working up the income ladder, the share runs from 8.1% to 3.2%, crossing the CPI's number somewhere between the seventh and eighth tenths. One number is standing in for all of that.
 
 ## Why we need to fix this: a case study using gasoline prices
+
+::: spacer 5px
 
 Gasoline is the fairest test we could give the CPI, because it is the one thing in the basket the BLS measures almost perfectly.
 
@@ -134,6 +140,8 @@ So here is where the case study lands, in our view. The CPI's gasoline number is
 
 ## A start to the discussion, and a dream
 
+::: spacer 5px
+
 For those of you who have worked in the corporate world, you know that person (likely a supervisor) that reviews work you've done, tells you something is wrong with it, but doesn't give any ideas on how to fix it? There's always a handful lurking around.
 
 I've always hated that person. Tell me my idea is bad—there's no problem with that. But then you better be ready to offer your idea for us to discuss. Suffice it to say, I don't want to be that person, which is why I offered an alternative to CPI in this post. Is my idea the best one? Of course not. I am a middle-aged generalist data journalist with a bunch of random life experience. I am certain that America is home to hundreds of creative PhD statistician / economists who could come up with far better ideas.
@@ -149,6 +157,8 @@ I don't have any power here beyond this report. All I can do is share data and s
 ::: divider
 
 ## Common questions
+
+::: spacer 5px
 
 ### Why not measure gasoline as a share of spending, the way the CPI does?
 
@@ -185,6 +195,8 @@ Because state income taxes vary by where you live, and adding them would mean pi
 
 ## How we built this
 
+::: spacer 5px
+
 Every number above is recomputed from published data each time we rebuild the page.
 
 - **Gas price.** Energy Information Administration weekly U.S. average for regular, all formulations, $4.478 in the week of September 21, 2026. The slider covers $2 to $7.
@@ -194,6 +206,8 @@ Every number above is recomputed from published data each time we rebuild the pa
 - **Taxes.** Federal income tax under the 2026 brackets with the standard deduction, the child tax credit and the earned income credit, plus Social Security and Medicare payroll taxes. Our figure for the median household, $74,634, lands within 2% of the Census Bureau's own measured post-tax median of $76,060.
 
 ## What this does not tell you
+
+::: spacer 5px
 
 - **We count federal taxes only.** Most states take income tax as well, which would lower take-home pay and raise every share above. So these figures are conservative.
 - **The six households are constructions, not real families.** Each input is a published average for a real group, but no single family matches all of them at once.
